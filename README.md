@@ -54,7 +54,3 @@ LangGraph 并行准备各章证据，写作环节根据篇幅选择统一起草�
 | [07 产品迭代](docs/07-产品迭代记录.md) | [08 部署与使用](docs/08-部署与使用指南.md) |
 
 [前端](frontend/) · [后端](backend/industry/) · [评测](evals/) · [示例](examples/) · [素材与授权记录](NOTICE.md)
-
-## 实机演示
-
-[观看 3 分钟实机演示（无旁白初剪）](assets/demos/yanxu-demo.mp4)
