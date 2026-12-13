@@ -1,0 +1,373 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>研序 · 产品与评测</title><style>
+*{box-sizing:border-box}body{font:16px/1.85 "Microsoft YaHei",sans-serif;color:#23364e;background:#f1f4f8;margin:0}main{margin:auto;max-width:1110px;background:white;padding:clamp(14px,4vw,50px)}nav{background:#112238;padding:10px;text-align:center;position:sticky;top:0;z-index:2}nav a{color:#dae8f8;font-size:14px;padding:7px 9px;display:inline-block}nav a.on{background:#345072;border-radius:6px;color:white}a{color:#216095;text-decoration:none}a:hover{text-decoration:underline}img,video{display:block;max-width:100%;margin:12px auto;border-radius:9px}h1,h2{font-family:SimSun,serif;line-height:1.45}h1{font-size:30px}h2{margin-top:36px;font-size:24px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid #dbe1e8;text-align:left;padding:10px}th{background:#edf3f9}pre{overflow:auto;padding:16px;background:#102237;color:#e3eef9;border-radius:10px}article{display:none}article.on{display:block}code{overflow-wrap:anywhere}video{width:100%}p{overflow-wrap:anywhere}footer{color:#6e8095;padding-top:30px}@media(max-width:720px){table{overflow:auto;display:block}td{min-width:100px}nav{position:static}}
+</style><nav><a href="#p0">项目概览</a><a href="#p1">需求</a><a href="#p2">竞品</a><a href="#p3">产品设计</a><a href="#p4">AI 架构</a><a href="#p5">评测</a><a href="#p6">复盘</a><a href="#p7">迭代</a><a href="#p8">部署</a><a href="#p13">样例成果</a></nav><main><article id="p0"><p><img src="assets/diagrams/cover.svg" alt="研序 · AI 行业研究工作台"></p>
+<h1>研序｜AI 行业研究工作台</h1>
+<p>研序面向投研、咨询、企业战略和产品团队，把行业初研中的资料搜集、分章写作与原文核对放在同一个工作台。用户确认研究计划后，可以跟踪任务进度，回查关键数字，围绕多份报告追问，并导出报告和汇报材料。</p>
+<p><strong>个人项目</strong>　产品设计、工作流实现与评测　｜　Next.js · TypeScript · FastAPI · Python · SQLite · LangGraph</p>
+<p><a href="examples/reports/green.md">阅读绿色环保行业报告</a>　·　<a href="examples/presentations/nev.pptx">下载新能源汽车汇报 PPTX</a>　·　<a href="#p8">本地启动</a></p>
+<h2>一次初研如何完成</h2>
+<p>以新能源汽车为例，用户关注销量增长与盈利的关系。研序将需求、产业链和政策分成独立任务，保留各章使用的公开资料。阅读报告时，用户可以核对销量、占比和统计期间，再决定哪些判断写入汇报。</p>
+<table>
+<thead>
+<tr>
+<th>研究计划</th>
+<th>任务与证据</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><img src="assets/screenshots/02-plan.png" alt="确认计划"></td>
+<td><img src="assets/screenshots/03-workspace.png" alt="研究工作区"></td>
+</tr>
+<tr>
+<td><strong>报告阅读</strong></td>
+<td><strong>汇报预览</strong></td>
+</tr>
+<tr>
+<td><img src="assets/screenshots/04-report.png" alt="报告阅读"></td>
+<td><img src="assets/screenshots/07-slides.png" alt="汇报预览"></td>
+</tr>
+</tbody></table>
+<p><a href="assets/screenshots/01-home.png">工作台首页</a> · <a href="examples/research-plans/nev.json">示例计划</a> · <a href="assets/screenshots/05-evidence.png">原文核查</a> · <a href="examples/reports/green.html">绿色环保报告 HTML 版</a></p>
+<p>汇报稿按章节提炼结论，将同一统计口径的年度数据转成可编辑图表，原文与来源保存在演讲者备注中。新能源汽车样例经过逐页编辑。 <a href="assets/screenshots/10-deck.png">查看十页缩略图</a></p><h2>Agent 如何协作</h2>
+<p>LangGraph 并行准备各章证据，写作环节根据篇幅选择统一起草或分章展开。终审编辑对照原文修改草稿，资料缺口触发定向补搜。报告问答从用户选定的资料中检索相关段落，回答附原文出处。</p>
+<p><img src="assets/diagrams/architecture.svg" alt="工作流"></p>
+<h2>评测结果</h2>
+<p>5 个行业共 100 项固定资料任务，其中选取 30 项各复跑两次。程序校验交付状态，匿名评审模型按完整性、事实正确性和可读性评分。</p>
+<table>
+<thead>
+<tr>
+<th>首轮可用率 · 项目负责人判定</th>
+<th>三次均通过 · 自动评审</th>
+<th>工具调用与参数 · 模拟接口</th>
+<th>首轮平均生成耗时</th>
+<th>每份可用报告模型费用估算</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>95/100</td>
+<td>25/30</td>
+<td>50/50</td>
+<td>58.73 秒</td>
+<td>约 0.07 元</td>
+</tr>
+</tbody></table>
+<p><a href="#p5">评测方法与自动评分明细</a> · <a href="#p10">失败案例</a> · <a href="evals/scripts/score.py">复算脚本</a></p>
+<h2>像素研究所</h2>
+<p>同一个研究项目也能在像素场景中查看。接待员负责接收委托，研究员提供专题交流，阅览室展示项目报告。</p>
+<p><img src="assets/screenshots/09-reading.png" alt="像素研究所与报告"></p>
+<h2>项目文档</h2>
+<table>
+<thead>
+<tr>
+<th>产品与体验</th>
+<th>实现与验证</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="#p1">01 产品需求</a></td>
+<td><a href="#p4">04 AI 技术架构</a></td>
+</tr>
+<tr>
+<td><a href="#p2">02 竞品分析</a></td>
+<td><a href="#p5">05 评测方案与结果</a></td>
+</tr>
+<tr>
+<td><a href="#p3">03 产品设计</a></td>
+<td><a href="#p6">06 项目复盘</a></td>
+</tr>
+<tr>
+<td><a href="#p7">07 产品迭代</a></td>
+<td><a href="#p8">08 部署与使用</a></td>
+</tr>
+</tbody></table>
+<p><a href="frontend/">前端</a> · <a href="backend/industry/">后端</a> · <a href="evals/">评测</a> · <a href="examples/">示例</a> · <a href="#p11">素材与授权记录</a></p>
+</article><article id="p1"><h1>产品需求文档</h1>
+<h2>一次行业初研要交付什么</h2>
+<p>产品经理准备新能源汽车市场汇报时，需要解释销量变化、判断政策影响，还要回答同事追问的统计口径。研序把研究问题、选用资料和报告保存在同一个项目里，方便投研、咨询及企业战略团队沿着结论找到原文。</p>
+<table>
+<thead>
+<tr>
+<th>用户任务</th>
+<th>优先级</th>
+<th>产品要求</th>
+<th>验收方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>明确调研重点</td>
+<td>P0</td>
+<td>确认行业、地区、观察期和章节，允许补充专题</td>
+<td>计划页列出所选章节与问题</td>
+</tr>
+<tr>
+<td>形成初稿</td>
+<td>P0</td>
+<td>导入原文或检索公开资料，按计划生成并复核</td>
+<td>所选章节逐项展示状态，完整报告包含全部选定章节</td>
+</tr>
+<tr>
+<td>核对关键数字</td>
+<td>P0</td>
+<td>保留原文、单位、期间与来源</td>
+<td>在正文打开标注，可以定位引用材料</td>
+</tr>
+<tr>
+<td>交付与追问</td>
+<td>P1</td>
+<td>支持报告问答、章节重写和多格式导出</td>
+<td>导出预览可读，追问可回查关联报告</td>
+</tr>
+<tr>
+<td>观察研究进展</td>
+<td>P1</td>
+<td>正式版与像素研究所共用项目</td>
+<td>切换界面后项目名称、完成数和正文一致</td>
+</tr>
+</tbody></table>
+<p>首轮可用报告率衡量用户一次提交后拿到可读初稿的比例。工具调用、重复运行、耗时和模型费用分别用于分析交付过程。<a href="#p5">查看评测记录</a></p>
+</article><article id="p2"><h1>竞品分析</h1>
+<p>以“研究中国新能源汽车需求变化，核对销量后准备汇报”为例，选取计划确认、研究交付和原文核对三个环节，对照各产品公开说明。</p>
+<table>
+<thead>
+<tr>
+<th>产品与资料</th>
+<th>产品做法</th>
+<th>研序的设计选择</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt">ChatGPT Deep Research</a></td>
+<td>用户可调整研究计划与资料来源，执行中可查看进展</td>
+<td>将地区、观察期和章节做成可修改的计划项，先确认统计对象</td>
+</tr>
+<tr>
+<td><a href="https://www.kimi.com/help/deep-research/deep-research-overview">Kimi 深度研究</a></td>
+<td>从任务规划进入资料研究，输出带目录和引用的多章节报告</td>
+<td>让每章对应研究问题，报告与汇报材料沿用章节顺序</td>
+</tr>
+<tr>
+<td><a href="https://support.google.com/gemininotebook/answer/16179559?hl=en">Gemini Notebook</a></td>
+<td>用户围绕选定材料提问，回答可关联原文</td>
+<td>把问答入口放进报告页，支持跨报告追问和原文定位</td>
+</tr>
+</tbody></table>
+<h2>取舍</h2>
+<p>行业初研常把相近数字放在同一张表里。以汽车为例，产量、销量和新车销量占比分别回答生产、需求和渗透程度三个问题。研序优先保留数字对应的时期、单位和统计对象，让用户在阅读时完成核对。像素研究所复用同一份项目记录，提供角色对话和任务观察入口。</p>
+</article><article id="p3"><h1>产品设计</h1>
+<p>用户带着“中国新能源汽车需求发生了什么变化”进入工作台。系统把宽泛问题拆成可以确认的任务，并沿用同一组材料完成报告和汇报。</p>
+<p><img src="assets/diagrams/journey.svg" alt="研究流程"></p>
+<h2>把决定权放在生成前</h2>
+<p><a href="assets/screenshots/00-brief.png">需求页</a>提供章节勾选、重点问题和篇幅选择。用户在<a href="assets/screenshots/02-plan.png">计划页</a>确认本次研究的章节与资料，执行期间可从<a href="assets/screenshots/03-workspace.png">研究工作区</a>查看任务产出和原文。</p>
+<h2>把核查放在阅读现场</h2>
+<p>报告默认呈现连贯正文。用户打开标注后，可以从关键指标回查原文和统计口径。章节重写入口靠近对应正文，导出预览单独控制标注，参考文献集中在文末。</p>
+<p><img src="assets/screenshots/05-evidence.png" alt="核查市场规模与供需"></p>
+<h2>让两种界面共用一个项目</h2>
+<p>正式版适合集中阅读和导出。进入像素研究所后，接待员受理委托，研究员按分工提供交流入口，阅览室展示同一项目的报告。界面切换沿用项目编号，章节进度取自后端。</p>
+<p><img src="assets/screenshots/09-reading.png" alt="像素研究所内阅读"></p>
+</article><article id="p4"><h1>AI 技术架构</h1>
+<p>Next.js 和 TypeScript 提供正式版与像素研究所两套界面。FastAPI 接收研究计划，SQLite 保存项目、来源快照和执行记录。LangGraph 管理任务分发、结果汇合和检查点。</p>
+<p><img src="assets/diagrams/architecture.svg" alt="架构图"></p>
+<h2>从研究计划到终稿</h2>
+<ol>
+<li><strong>确定材料。</strong> <a href="backend/industry/acquisition.py">资料采集</a>按研究问题组织搜索，保留原文与指标。用户导入的文件也可以进入本轮资料集。</li>
+<li><strong>按章准备证据。</strong> <a href="backend/industry/report_graph.py">工作流</a>按章节分发任务，并发上限为 4。市场、政策等角色从同一份快照筛选相关材料，结果按计划顺序汇合。并行发生在证据准备环节。</li>
+<li><strong>组织论述。</strong> <a href="backend/industry/engine.py">写作调度</a>结合章节数量与字数选择写作路径。新稿达到三章、总预算在 3000 字以内时可统一起草，长稿按章展开。程序检查引用编号与指标绑定。</li>
+<li><strong>终审交付。</strong> <a href="backend/industry/whole_review.py">终审编辑</a>对照草稿和原文返回修订后的章节。证据缺口可以触发定向补搜，保留已有成果，按章处理剩余问题。</li>
+</ol>
+<h2>报告问答</h2>
+<p><img src="assets/diagrams/retrieval.svg" alt="问答检索"></p>
+<p><a href="backend/industry/retrieval.py">检索模块</a>先统一年份、简称和指标表达，再由 BM25 匹配已保存的原文。配置本地 <a href="backend/industry/semantic_retrieval.py">BGE-M3 向量索引</a>后可融合语义候选。数字和口径问题优先保留关键词匹配，开放问题可借助语义召回补充材料。</p>
+</article><article id="p5"><h1>评测方案与结果</h1>
+<p>2026 年 12 月 10 日的固定资料评测覆盖海上风电、工商业储能、冷链物流、数据中心制冷和医疗器械，每个行业 20 题。100 项任务各运行一次，其中 30 项再运行两次，共 160 条记录。报告生成使用 DeepSeek Flash。</p>
+<p><img src="assets/diagrams/evaluation.svg" alt="评测流程"></p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>结果</th>
+<th>计算口径</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>首轮可用报告率</td>
+<td>95/100</td>
+<td>项目负责人最终确认的汇总，5 份判为不可用</td>
+</tr>
+<tr>
+<td>首轮自动通过率</td>
+<td>99/100</td>
+<td>程序检查交付状态，匿名模型按统一量表评分</td>
+</tr>
+<tr>
+<td>三次均通过率</td>
+<td>25/30，83.3%</td>
+<td>同题三轮均达到自动通过标准</td>
+</tr>
+<tr>
+<td>工具调用与参数正确率</td>
+<td>50/50</td>
+<td>模拟接口响应，核验请求路径、参数与复用行为</td>
+</tr>
+<tr>
+<td>首轮平均生成时间</td>
+<td>58.73 秒</td>
+<td>从冻结材料开始，统计写作、终审和自动修订</td>
+</tr>
+<tr>
+<td>每份可用报告模型费用</td>
+<td>约 0.07 元</td>
+<td>首轮生成费用估算合计 6.71 元，按 95 份折算</td>
+</tr>
+</tbody></table>
+<p>匿名评审按完整性 30%、事实正确性 40%、可读性 30% 计分。Y071 将两类自然冷却时长混用，触发跨章冲突。95 份为项目负责人确认的汇总数，运行明细记录自动评审结果。</p>
+<h2>如何复算</h2>
+<p>在仓库根目录运行 <code>python evals/scripts/score.py</code>。脚本按原评测假设计算生成费用，每百万输入和输出 token 分别为 0.30 和 1.20 美元，汇率取 7.2。按自动通过的 99 份计算，每份约 0.0678 元。费用统计仅含报告生成阶段的模型用量。</p>
+<p><a href="evals/datasets/tasks.csv">100 项任务</a> · <a href="evals/results/runs.csv">160 条运行记录</a> · <a href="#p9">评分表</a> · <a href="evals/results/tools.json">工具明细</a> · <a href="#p10">失败样本</a></p>
+<p>安装后端依赖后运行 <code>python evals/scripts/tools_offline.py --direct-final</code>。首次检索、知乎线索、原文抓取、缓存复用和定向补搜各 10 例，结果写入本地 tool-replay.json。</p>
+</article><article id="p6"><h1>项目复盘</h1>
+<h2>终审为什么改成交付整章</h2>
+<p>早期流程要求模型给出待替换的句子和位置。初稿经过数字标记和格式清理后，模型引用的原句可能已经变化，修订就会卡在定位环节。新版将草稿、研究要求与原文一起交给终审编辑，直接返回修订后的章节。系统按章节保存结果，便于保留已完成的内容。</p>
+<h2>数字一致，结论仍可能偏离原文</h2>
+<p>数据中心制冷任务 Y071 中，两个排名用了同一个百分比。核对原文发现，部分自然冷却与完全自然冷却对应不同工况。下一轮验收时，跨城市排名应先对齐指标定义、运行条件和观察期，再核对数值。</p>
+<h2>重复运行暴露了什么</h2>
+<p>首轮自动评审有 99 份通过，抽取的 30 项任务中有 25 项连续三次通过。复跑记录里，5 项任务合计出现 6 次缺少可评正文。下一轮优先记录每次请求、解析与保存的结果，区分模型响应异常和任务状态异常。</p>
+<p><a href="#p10">查看失败样本</a> · <a href="#p9">查看评分标准</a></p>
+</article><article id="p7"><h1>产品迭代记录</h1>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>发现的问题</th>
+<th>产品调整</th>
+<th>可查看的成果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>研究计划</td>
+<td>同一行业的研究重点随任务变化</td>
+<td>开放章节勾选、专题补充、篇幅与起止年份设置</td>
+<td><a href="assets/screenshots/00-brief.png">需求表单</a></td>
+</tr>
+<tr>
+<td>证据核查</td>
+<td>核对数字需要在多处查找原文</td>
+<td>将来源快照和指标关联到正文，标注按需展开</td>
+<td><a href="assets/screenshots/05-evidence.png">证据面板</a></td>
+</tr>
+<tr>
+<td>写作与终审</td>
+<td>局部修订依赖原句定位</td>
+<td>终审按章返回成稿，缺少资料时定向补搜</td>
+<td><a href="backend/industry/whole_review.py">终审逻辑</a></td>
+</tr>
+<tr>
+<td>任务可视化</td>
+<td>生成期间需要了解分工和进度</td>
+<td>增加像素研究所，复用正式版项目与报告</td>
+<td><a href="assets/screenshots/09-reading.png">场景截图</a></td>
+</tr>
+<tr>
+<td>阅读与交付</td>
+<td>正文标注和参考文献影响汇报版式</td>
+<td>标注默认收起，参考文献统一编排，支持预览和幻灯片导出</td>
+<td><a href="assets/screenshots/06-export.png">导出预览</a></td>
+</tr>
+</tbody></table>
+</article><article id="p8"><h1>部署与使用指南</h1>
+<p>本地验证环境为 Windows、Python 3.12 和 Node.js 24。解压项目后，在仓库根目录打开两个 PowerShell 窗口。</p>
+<h2>启动后端</h2>
+<pre><code class="language-powershell">python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r backend/requirements-industry.txt
+$env:OFFLINE_MODE=&quot;true&quot;
+.\.venv\Scripts\python.exe -m uvicorn industry.main:app --app-dir backend --host 127.0.0.1 --port 8896
+</code></pre>
+<h2>启动前端</h2>
+<pre><code class="language-powershell">Set-Location frontend
+npm.cmd ci
+npm.cmd run build
+$env:YANXU_API_PORT=&quot;8896&quot;
+$env:PORT=&quot;8898&quot;
+npm.cmd start
+</code></pre>
+<p>打开 <a href="http://127.0.0.1:8898/">研究工作台</a>。选择「使用样例」，确认研究问题和章节后开始研究。查看工作区中的来源和任务产出，进入完整报告，点击「导出预览」即可打印为 PDF 或下载 PPTX。</p>
+<h2>模型与数据</h2>
+<p>内置新能源汽车样例使用本地资料编排。在线研究可在工作台的「模型设置」中填写服务地址、模型名和密钥，测试连接后启用。使用环境文件时，将根目录的 <a href=".env.example">.env.example</a> 复制为 backend/.env，填写配置，将 OFFLINE_MODE 设为 false 并清除启动窗口中的同名覆盖变量后重启。</p>
+<p>两套界面共用后端。运行时数据库与本地模型设置保存在 data 目录。分享项目时只打包已跟踪文件。</p>
+<h2>验证</h2>
+<p>在前端目录运行 <code>npm.cmd test</code>。在仓库根目录运行下列命令，分别复算评测结果和重新执行模拟接口测试。</p>
+<pre><code class="language-powershell">.\.venv\Scripts\python.exe evals/scripts/score.py
+.\.venv\Scripts\python.exe evals/scripts/tools_offline.py --direct-final
+</code></pre>
+</article><article id="p9"><h1>报告评分表</h1>
+<p>评审模型读取研究问题、冻结材料和匿名稿件，按下表给分。程序汇总完整性、事实正确性与可读性，证据和推理用于定位失分原因。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>2 分</th>
+<th>1 分</th>
+<th>0 分</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>完整性 30%</td>
+<td>回答范围、核心问题和研究含义</td>
+<td>覆盖核心问题，部分要求遗漏</td>
+<td>缺失核心回答</td>
+</tr>
+<tr>
+<td>事实正确性 40%</td>
+<td>关键数字、时间和对象匹配</td>
+<td>局部口径需校正</td>
+<td>关键判断与材料冲突</td>
+</tr>
+<tr>
+<td>可读性 30%</td>
+<td>层次清晰，可独立阅读</td>
+<td>结构可辨，局部重复</td>
+<td>内容零散，难以阅读</td>
+</tr>
+<tr>
+<td>证据</td>
+<td>关键结论可定位</td>
+<td>部分引用关联较弱</td>
+<td>关键证据缺失</td>
+</tr>
+<tr>
+<td>推理</td>
+<td>论据与结论一致</td>
+<td>部分推断跨度较大</td>
+<td>核心推理断裂</td>
+</tr>
+</tbody></table>
+<p>加权得分为完整性 × 15 ＋ 事实正确性 × 20 ＋ 可读性 × 15。自动通过要求完整交付、耗时在 1800 秒以内、三个计分项均达到 1 分、总分达到 60 分，严重事实错误和跨章冲突标记均为零。</p>
+</article><article id="p10"><h1>失败样本复盘</h1>
+<table>
+<thead>
+<tr>
+<th>任务</th>
+<th>评审记录</th>
+<th>产品处理建议</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Y071 数据中心制冷</td>
+<td>原文将贵阳的 31.8% 归入部分自然冷却，报告同时用于完全自然冷却。评审标出跨章冲突</td>
+<td>比较城市排名前，按冷却模式分别整理指标，并回查排名对应的原文</td>
+</tr>
+<tr>
+<td>Y097 医疗器械</td>
+<td>首轮摘要与正文重复，第二次运行缺少可评正文</td>
+<td>摘要只保留主要发现，交付前检查章节内容是否齐全</td>
+</tr>
+<tr>
+<td>Y087 医疗器械</td>
+<td>首轮通过，第二、三次运行均缺少可评正文</td>
+<td>分开记录模型返回、解析和保存状态，重跑时从最近成功环节继续</td>
+</tr>
+</tbody></table>
+<p>在<a href="evals/results/runs.csv">运行明细</a>中按任务编号查找各轮记录。</p>
+</article><article id="p11"><h1>素材与授权记录</h1>
+<p>研序项目的代码、产品文档与演示由项目作者整理。第三方依赖沿用各自的许可条款，版本见<a href="frontend/package-lock.json">前端依赖锁定文件</a>和<a href="backend/requirements-industry.txt">后端依赖清单</a>。</p>
+<p>思源宋体随附 <a href="frontend/public/pixel/assets/fonts/SourceHanSerif-OFL.txt">SIL Open Font License</a>。示例报告所用行业资料的发布机构与原文链接列于报告末尾。素材目录收录工作台实机截图与本地演示录像。</p>
+</article><article id="p13"><h1>样例成果</h1><p><a href="examples/reports/green.html">阅读中国绿色环保行业研究 · 8 章</a>　 <a href="examples/presentations/nev.pptx">下载新能源汽车汇报 PPTX</a></p><img src="assets/screenshots/07-slides.png"><img src="assets/screenshots/08-pixel.png"></article><footer>研序　/　AI 行业研究工作台</footer></main><script>function show(){let id=location.hash.slice(1)||'p0';document.querySelectorAll('article,nav a').forEach(el=>el.classList.toggle('on',el.id===id||el.hash==='#'+id));scrollTo(0,0)}onhashchange=show;show()</script></html>

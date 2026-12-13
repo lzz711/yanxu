@@ -1,0 +1,24 @@
+{
+  "industry": "新能源汽车",
+  "region": "中国",
+  "period": "2023—2024",
+  "purpose": "行业全景",
+  "questions": [
+    "中国新能源汽车行业需求在观察期如何变化？"
+  ],
+  "chapters": [
+    "scope",
+    "market",
+    "chain",
+    "policy",
+    "trends",
+    "risks"
+  ],
+  "source_ids": [
+    "S-47e55e64c6be",
+    "S-39e1b8f10e1c",
+    "S-9f195a4852c4",
+    "S-a0bead6b2538"
+  ],
+  "mode": "compiled"
+}

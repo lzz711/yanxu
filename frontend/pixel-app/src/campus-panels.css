@@ -1,0 +1,264 @@
+.campus-theme {
+  --campus-frame: #181d20;
+  --campus-panel: #161a1ddb;
+  --campus-panel-ink: #fffefa;
+  --campus-panel-muted: #e0e6e9;
+  --campus-panel-line: #ffffff2e;
+  --campus-panel-accent: #dceeff;
+  --campus-panel-accent-ink: #183350;
+  --campus-action-blue: #244763;
+  --campus-action-hover: #315b7d;
+  --campus-champagne: #e7c994;
+  --campus-champagne-ink: #3f3020;
+}
+.campus-glass:is(.campus-top, .campus-dock) {
+  background: var(--campus-frame);
+  border-color: var(--campus-panel-line);
+}
+.campus-top-tools { display: flex; align-items: center; gap: 6px; }
+.campus-top-tools .campus-return {
+  background: #25323d;
+  border-color: #526c80;
+  color: #e1effb;
+}
+.campus-top-tools .campus-return:hover { background: #304859; }
+.campus-top-tools .campus-top-action[aria-expanded="true"] {
+  background: #ffffff32;
+  border-color: #caf0ff8c;
+}
+.campus-top-tools .campus-next {
+  background: var(--campus-panel-accent);
+  border-color: var(--campus-panel-accent);
+  color: var(--campus-panel-accent-ink);
+  font-weight: 650;
+}
+.campus-top-tools :is(.campus-new, .campus-next[aria-expanded]) {
+  background: var(--campus-action-blue);
+  border-color: #537da0;
+  color: #f0f6ff;
+  font-weight: 650;
+}
+.campus-top-tools :is(.campus-new, .campus-next[aria-expanded]):hover,
+.campus-top-tools .campus-next[aria-expanded="true"] {
+  background: var(--campus-action-hover);
+  border-color: #7d9dbb;
+}
+.campus-progress[data-active="true"] {
+  border-color: #94c4f1;
+  color: #ebf6ff;
+  background: #345e83;
+  animation: campus-progress-pulse 1.8s ease-in-out infinite;
+}
+@keyframes campus-progress-pulse {
+  50% { box-shadow: 0 0 0 3px #94c4f14c; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .campus-progress[data-active="true"] { animation: none; }
+}
+.campus-workbench-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 14;
+}
+.campus-viewport > .overlay.campus-top-overlay {
+  position: absolute;
+  padding: 10px;
+}
+.campus-viewport > .overlay.campus-top-overlay > .modal { max-height: 100%; }
+.campus-viewport > .overlay.campus-project-overlay {
+  align-items: start;
+  justify-content: end;
+  padding: 10px clamp(10px, 2vw, 30px);
+}
+.campus-project-overlay .campus-dialog { width: min(560px, 100%); }
+.campus-delivery {
+  position: absolute;
+  z-index: 13;
+  inset: auto 16px 16px auto;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 10px 8px 14px;
+  border: 1px solid var(--campus-panel-line);
+  border-radius: 13px;
+  color: var(--campus-panel-ink);
+  background: var(--campus-panel);
+  backdrop-filter: blur(14px);
+}
+.campus-delivery .button {
+  border-color: var(--campus-panel-accent);
+  background: var(--campus-panel-accent);
+  color: var(--campus-panel-accent-ink);
+}
+.campus-theme :is(.campus-surface.campus-dark-panel, .overlay .modal.campus-dark-panel) {
+  color-scheme: dark;
+  --ink: var(--campus-panel-ink);
+  --muted: var(--campus-panel-muted);
+  --line: var(--campus-panel-line);
+  --campus-field-background: #ffffff0e;
+  --campus-placeholder: #c6ceca;
+  --campus-secondary-background: #ffffff10;
+  --campus-secondary-hover: #ffffff22;
+  --campus-focus: var(--campus-panel-accent);
+  --paper-ink: var(--campus-panel-ink);
+  --paper-line: var(--campus-panel-line);
+  --paper-shade: #ffffff0d;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  background: var(--campus-panel);
+  box-shadow: 0 18px 48px #0007;
+  backdrop-filter: blur(14px);
+}
+/* Shared forms and dialogs keep their own light palette inside the glass shell. */
+.campus-theme :is(.overlay .modal:not(.campus-dark-panel), .campus-dark-panel :is(.clarify-layout, .industry-page, .research-quality)) {
+  color-scheme: light;
+  --ink: var(--campus-light-ink);
+  --muted: var(--campus-light-muted);
+  --line: var(--campus-light-line);
+  --campus-field-background: #fff;
+  --campus-placeholder: #4d6178;
+  --campus-secondary-background: #fff;
+  --campus-secondary-hover: #e6eff8;
+  --campus-focus: #315b7d;
+  color: var(--ink);
+}
+.campus-dark-panel :is(.clarify-layout, .industry-page, .research-quality) {
+  background: #f8fafd;
+}
+.campus-theme .modal:not(.campus-dark-panel) :is(.segmented button, .muted, .industry-empty,
+  .source-inspection summary, .industry-source-details summary, .source-text) {
+  color: var(--muted);
+}
+.campus-theme :is(.clarify-layout, .modal:not(.campus-dark-panel)) :is(.industry-plan-title p,
+  .industry-plan-tasks p, .industry-plan-writing, .industry-plan-method) {
+  color: var(--muted);
+}
+.campus-theme .clarify-layout :is(.clarify-guide > p, .brief-facts span, .brief-source strong,
+  .company-initial, .industry-scope-fields label, .purpose-options small, .industry-mode-options small,
+  .report-length-options small, .auto-source-option small) {
+  color: var(--muted);
+}
+.campus-theme :is(.clarify-layout, .modal:not(.campus-dark-panel)) :is(.section-caption > span,
+  .industry-plan-tasks article > span, .industry-plan-tasks small, .industry-attachment > span,
+  .industry-chapter-options > button > span:first-child, .chapter-editor > button > span:first-child) {
+  color: #745b38;
+}
+.campus-theme .industry-page :is(.industry-project-list small, .industry-document p,
+  .industry-document > small, .industry-page-heading p) {
+  color: var(--muted);
+}
+.campus-theme .industry-page .industry-document footer { color: #745b38; }
+.campus-theme :is(.campus-dark-panel > .campus-surface-title, .overlay .modal.campus-dark-panel > header) {
+  background: #ffffff0d;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.campus-theme .campus-dark-panel :is(.campus-surface-title h2, .campus-surface-title a, header > h2, header > .icon) {
+  color: var(--ink);
+}
+.campus-theme .overlay .modal.campus-dark-panel > header h2 { color: var(--ink); }
+.campus-dark-panel :is(.campus-surface-title a:hover, .campus-project-list > button:hover) { background: #ffffff24; }
+.campus-dark-panel .campus-project-list > button,
+.campus-theme .campus-dark-panel :is(.button:not(.primary), .commission-quiet) {
+  color: var(--ink);
+  background: var(--campus-secondary-background);
+  border-color: var(--line);
+}
+.campus-dark-panel .campus-project-list > button[aria-pressed="true"] {
+  background: #a0c8f32e;
+  border-color: #a0c8f383;
+}
+.campus-theme .campus-dark-panel :is(.button.primary, .commission-primary) {
+  background: var(--campus-panel-accent);
+  color: var(--campus-panel-accent-ink);
+  border-color: var(--campus-panel-accent);
+}
+.campus-theme .campus-dark-panel :is(.button:not(.primary), .commission-quiet):hover:not(:disabled) {
+  background: var(--campus-secondary-hover);
+}
+.campus-theme .campus-dark-panel :is(.button.primary, .commission-primary):hover:not(:disabled) { background: #eef7ff; }
+.campus-dark-panel :is(input:not([type="checkbox"]), textarea, select, .commission-scope) {
+  background: var(--campus-field-background);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.campus-dark-panel.campus-model-settings label input:not([type="checkbox"]) {
+  background: var(--campus-field-background);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.campus-dark-panel :is(input, textarea)::placeholder { color: var(--campus-placeholder); }
+.campus-dark-panel :is(.commission-letterhead h1, .commission-letterhead h2, .campus-project-list strong) { color: var(--ink); }
+.campus-dark-panel :is(.commission-letterhead > svg, .commission-letterhead > div > span, .commission-optional,
+  .commission-scope summary span, .commission-note, .campus-project-list small) { color: var(--muted); }
+.campus-dark-panel .commission-stamp {
+  background: #465e79;
+  border-color: #c1d7eb;
+  outline-color: #738ba5;
+}
+.campus-dark-panel :is(.task-header, .work-left, .work-center, .industry-work-evidence, .evidence-pane,
+  .stream-toolbar, .agent-stream, .stream-footer) {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.campus-dark-panel :is(.work-left, .task-header, .stream-toolbar, .stream-footer, .evidence-pane > header) {
+  background: #ffffff08;
+  border-color: var(--line);
+}
+.campus-dark-panel :is(.message-card, .industry-work-done, .industry-task-output, .evidence-card, .industry-coverage,
+  .industry-status-note, .source-inspection, .small-search, .clarify-guide, .clarify-right, .clarify-form) {
+  background: #ffffff0d;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.campus-dark-panel :is(.task-heading strong, .task-heading small, .task-actions .badge, .industry-runtime,
+  .research-flow strong, .research-flow small, .flow-title, .left-section-title, .work-task-list button,
+  .work-task-list small, .message-meta, .message-meta time, .message-card > p, .message-card small,
+  .industry-progress-title strong, .stream-footer, .stream-tabs button, .industry-work-done p,
+  .industry-work-done summary, .evidence-pane :is(strong, summary, small, .pane-note, .evidence-card-type),
+  .industry-coverage :is(p, li), .campus-role-card p, .source-inspection, .campus-project-list > button > span) {
+  color: var(--ink);
+}
+.campus-dark-panel :is(.task-actions .badge, .evidence-tag, .industry-sync, .evidence-pane > header > small) {
+  background: #ffffff1a;
+  color: var(--ink);
+  border-color: var(--line);
+}
+.campus-dark-panel :is(.message-meta > strong, .message-meta > span, .message-kind, .industry-runtime time,
+  .industry-work-evidence .evidence-card > span:last-child, .stream-footer > button) {
+  color: var(--muted);
+}
+.campus-dark-panel :is(.stream-tabs button.active, .evidence-card a, .campus-actions a) { color: var(--campus-panel-accent); }
+.campus-dark-panel :focus-visible { outline-color: var(--campus-focus); }
+.campus-dark-panel .research-flow li:is(.recorded, .partial) > span,
+.campus-dark-panel .task-short-id {
+  background: var(--campus-champagne);
+  border-color: #f0d8ad;
+  color: var(--campus-champagne-ink);
+}
+.campus-dark-panel .work-task-list > button[aria-pressed="true"] {
+  background: #e7c99423;
+  border-color: #e7c9947a;
+}
+.campus-dark-panel :is(.campus-paper-meta, .campus-paper-incomplete) { color: var(--muted); }
+.campus-dark-panel .campus-paper :is(h3, .campus-paper-finding) { color: var(--ink); }
+.campus-dark-panel .campus-paper-notes li {
+  background: #ffffff0e;
+  border-left-color: #e7c99491;
+}
+.campus-dark-panel .campus-paper-notes button { color: var(--campus-champagne); }
+@media (max-width: 860px) {
+  .campus-top { flex-wrap: wrap; }
+  .campus-top-tools { order: 1; margin-inline-start: auto; }
+  .campus-project { order: 2; flex: 1 0 100%; justify-content: start; }
+  .campus-location, .campus-map-link > span { display: none; }
+}
+@media (max-width: 530px) {
+  .campus-top { padding: 5px 7px; }
+  .campus-top-tools { gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+  .campus-top-tools .campus-top-action { min-height: 38px; gap: 4px; }
+  .campus-top-tools :is(.campus-next, .campus-progress) > svg { display: none; }
+  .campus-dock .campus-help { display: none; }
+}

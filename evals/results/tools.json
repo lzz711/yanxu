@@ -1,0 +1,402 @@
+[
+  {
+    "id": "T01",
+    "kind": "initial",
+    "industry": "数据中心制冷",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T02",
+    "kind": "initial",
+    "industry": "数据中心制冷",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T03",
+    "kind": "initial",
+    "industry": "储能",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T04",
+    "kind": "initial",
+    "industry": "储能",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T05",
+    "kind": "initial",
+    "industry": "新能源汽车",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T06",
+    "kind": "initial",
+    "industry": "新能源汽车",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T07",
+    "kind": "initial",
+    "industry": "光伏",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T08",
+    "kind": "initial",
+    "industry": "光伏",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T09",
+    "kind": "initial",
+    "industry": "工业软件",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T10",
+    "kind": "initial",
+    "industry": "工业软件",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索携带地区、行业、观察期和章节重点，采用返回的原文",
+    "passed": true
+  },
+  {
+    "id": "T11",
+    "kind": "zhihu_leads",
+    "industry": "数据中心制冷",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T12",
+    "kind": "zhihu_leads",
+    "industry": "数据中心制冷",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T13",
+    "kind": "zhihu_leads",
+    "industry": "储能",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T14",
+    "kind": "zhihu_leads",
+    "industry": "储能",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T15",
+    "kind": "zhihu_leads",
+    "industry": "新能源汽车",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T16",
+    "kind": "zhihu_leads",
+    "industry": "新能源汽车",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T17",
+    "kind": "zhihu_leads",
+    "industry": "光伏",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T18",
+    "kind": "zhihu_leads",
+    "industry": "光伏",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T19",
+    "kind": "zhihu_leads",
+    "industry": "工业软件",
+    "period": "2023—2024",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T20",
+    "kind": "zhihu_leads",
+    "industry": "工业软件",
+    "period": "2024—2025",
+    "expected": "DeepSeek 搜索并有一次知乎线索查询，知乎参数包含同一范围和章节重点",
+    "passed": true
+  },
+  {
+    "id": "T21",
+    "kind": "fetch_original",
+    "industry": "数据中心制冷",
+    "period": "2023—2024",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T22",
+    "kind": "fetch_original",
+    "industry": "数据中心制冷",
+    "period": "2024—2025",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T23",
+    "kind": "fetch_original",
+    "industry": "储能",
+    "period": "2023—2024",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T24",
+    "kind": "fetch_original",
+    "industry": "储能",
+    "period": "2024—2025",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T25",
+    "kind": "fetch_original",
+    "industry": "新能源汽车",
+    "period": "2023—2024",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T26",
+    "kind": "fetch_original",
+    "industry": "新能源汽车",
+    "period": "2024—2025",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T27",
+    "kind": "fetch_original",
+    "industry": "光伏",
+    "period": "2023—2024",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T28",
+    "kind": "fetch_original",
+    "industry": "光伏",
+    "period": "2024—2025",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T29",
+    "kind": "fetch_original",
+    "industry": "工业软件",
+    "period": "2023—2024",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T30",
+    "kind": "fetch_original",
+    "industry": "工业软件",
+    "period": "2024—2025",
+    "expected": "搜索返回无正文链接时，调用 DeepSeek Fetch 读取该链接",
+    "passed": true
+  },
+  {
+    "id": "T31",
+    "kind": "cached_source",
+    "industry": "数据中心制冷",
+    "period": "2023—2024",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T32",
+    "kind": "cached_source",
+    "industry": "数据中心制冷",
+    "period": "2024—2025",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T33",
+    "kind": "cached_source",
+    "industry": "储能",
+    "period": "2023—2024",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T34",
+    "kind": "cached_source",
+    "industry": "储能",
+    "period": "2024—2025",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T35",
+    "kind": "cached_source",
+    "industry": "新能源汽车",
+    "period": "2023—2024",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T36",
+    "kind": "cached_source",
+    "industry": "新能源汽车",
+    "period": "2024—2025",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T37",
+    "kind": "cached_source",
+    "industry": "光伏",
+    "period": "2023—2024",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T38",
+    "kind": "cached_source",
+    "industry": "光伏",
+    "period": "2024—2025",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T39",
+    "kind": "cached_source",
+    "industry": "工业软件",
+    "period": "2023—2024",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T40",
+    "kind": "cached_source",
+    "industry": "工业软件",
+    "period": "2024—2025",
+    "expected": "使用已保存原文，不重复发起检索或抓取",
+    "passed": true
+  },
+  {
+    "id": "T41",
+    "kind": "targeted_supplement",
+    "industry": "数据中心制冷",
+    "period": "2023—2024",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T42",
+    "kind": "targeted_supplement",
+    "industry": "数据中心制冷",
+    "period": "2024—2025",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T43",
+    "kind": "targeted_supplement",
+    "industry": "储能",
+    "period": "2023—2024",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T44",
+    "kind": "targeted_supplement",
+    "industry": "储能",
+    "period": "2024—2025",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T45",
+    "kind": "targeted_supplement",
+    "industry": "新能源汽车",
+    "period": "2023—2024",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T46",
+    "kind": "targeted_supplement",
+    "industry": "新能源汽车",
+    "period": "2024—2025",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T47",
+    "kind": "targeted_supplement",
+    "industry": "光伏",
+    "period": "2023—2024",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T48",
+    "kind": "targeted_supplement",
+    "industry": "光伏",
+    "period": "2024—2025",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T49",
+    "kind": "targeted_supplement",
+    "industry": "工业软件",
+    "period": "2023—2024",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  },
+  {
+    "id": "T50",
+    "kind": "targeted_supplement",
+    "industry": "工业软件",
+    "period": "2024—2025",
+    "expected": "终审明确指出缺少核心原始统计后，按本章口径触发一次定向补搜",
+    "passed": true
+  }
+]

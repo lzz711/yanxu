@@ -1,0 +1,37 @@
+.research-quality {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  padding: 36px clamp(18px, 4vw, 44px);
+}
+
+.quality-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dce3ec;
+}
+
+.quality-heading h1 { margin: 0 0 8px; font-size: 28px; }
+.quality-heading p, .quality-metric p { margin: 0; color: var(--studio-text-muted); line-height: 1.55; }
+.research-quality section { margin-top: 24px; }
+.research-quality h2 { margin: 0 0 12px; font-size: 17px; }
+
+.quality-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 222px), 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.quality-metric {
+  background: white;
+  border: 1px solid #dce3ec;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.quality-metric dt { color: #334b68; }
+.quality-metric dd { margin: 8px 0; font-size: 23px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.quality-metric p { font-size: 13px; }
