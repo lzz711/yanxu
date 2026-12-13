@@ -2,10 +2,10 @@
 *{box-sizing:border-box}body{font:16px/1.85 "Microsoft YaHei",sans-serif;color:#23364e;background:#f1f4f8;margin:0}main{margin:auto;max-width:1110px;background:white;padding:clamp(14px,4vw,50px)}nav{background:#112238;padding:10px;text-align:center;position:sticky;top:0;z-index:2}nav a{color:#dae8f8;font-size:14px;padding:7px 9px;display:inline-block}nav a.on{background:#345072;border-radius:6px;color:white}a{color:#216095;text-decoration:none}a:hover{text-decoration:underline}img,video{display:block;max-width:100%;margin:12px auto;border-radius:9px}h1,h2{font-family:SimSun,serif;line-height:1.45}h1{font-size:30px}h2{margin-top:36px;font-size:24px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid #dbe1e8;text-align:left;padding:10px}th{background:#edf3f9}pre{overflow:auto;padding:16px;background:#102237;color:#e3eef9;border-radius:10px}article{display:none}article.on{display:block}code{overflow-wrap:anywhere}video{width:100%}p{overflow-wrap:anywhere}footer{color:#6e8095;padding-top:30px}@media(max-width:720px){table{overflow:auto;display:block}td{min-width:100px}nav{position:static}}
 </style><nav><a href="#p0">项目概览</a><a href="#p1">需求</a><a href="#p2">竞品</a><a href="#p3">产品设计</a><a href="#p4">AI 架构</a><a href="#p5">评测</a><a href="#p6">复盘</a><a href="#p7">迭代</a><a href="#p8">部署</a><a href="#p13">样例成果</a></nav><main><article id="p0"><p><img src="assets/diagrams/cover.svg" alt="研序 · AI 行业研究工作台"></p>
 <h1>研序｜AI 行业研究工作台</h1>
-<p>研序面向投研、咨询、企业战略和产品团队，把行业初研中的资料搜集、分章写作与原文核对放在同一个工作台。用户确认研究计划后，可以跟踪任务进度，回查关键数字，围绕多份报告追问，并导出报告和汇报材料。</p>
+<p>研序面向投研、咨询、企业战略和产品团队，把行业研究中的资料搜集、分章写作与原文核对放在同一个工作台。用户确认研究计划后，可以跟踪任务进度，回查关键数字，围绕多份报告追问，并导出报告和汇报材料。</p>
 <p><strong>个人项目</strong>　产品设计、工作流实现与评测　｜　Next.js · TypeScript · FastAPI · Python · SQLite · LangGraph</p>
-<p><a href="examples/reports/green.md">阅读绿色环保行业报告</a>　·　<a href="examples/presentations/nev.pptx">下载新能源汽车汇报 PPTX</a>　·　<a href="#p8">本地启动</a></p>
-<h2>一次初研如何完成</h2>
+<p><a href="#p8">本地启动</a></p>
+<h2>一次研究如何完成</h2>
 <p>以新能源汽车为例，用户关注销量增长与盈利的关系。研序将需求、产业链和政策分成独立任务，保留各章使用的公开资料。阅读报告时，用户可以核对销量、占比和统计期间，再决定哪些判断写入汇报。</p>
 <table>
 <thead>
@@ -82,7 +82,7 @@
 </tbody></table>
 <p><a href="frontend/">前端</a> · <a href="backend/industry/">后端</a> · <a href="evals/">评测</a> · <a href="examples/">示例</a> · <a href="#p11">素材与授权记录</a></p>
 </article><article id="p1"><h1>产品需求文档</h1>
-<h2>一次行业初研要交付什么</h2>
+<h2>一次行业研究要交付什么</h2>
 <p>产品经理准备新能源汽车市场汇报时，需要解释销量变化、判断政策影响，还要回答同事追问的统计口径。研序把研究问题、选用资料和报告保存在同一个项目里，方便投研、咨询及企业战略团队沿着结论找到原文。</p>
 <table>
 <thead>
@@ -152,7 +152,7 @@
 </tr>
 </tbody></table>
 <h2>取舍</h2>
-<p>行业初研常把相近数字放在同一张表里。以汽车为例，产量、销量和新车销量占比分别回答生产、需求和渗透程度三个问题。研序优先保留数字对应的时期、单位和统计对象，让用户在阅读时完成核对。像素研究所复用同一份项目记录，提供角色对话和任务观察入口。</p>
+<p>行业研究常把相近数字放在同一张表里。以汽车为例，产量、销量和新车销量占比分别回答生产、需求和渗透程度三个问题。研序优先保留数字对应的时期、单位和统计对象，让用户在阅读时完成核对。像素研究所复用同一份项目记录，提供角色对话和任务观察入口。</p>
 </article><article id="p3"><h1>产品设计</h1>
 <p>用户带着“中国新能源汽车需求发生了什么变化”进入工作台。系统把宽泛问题拆成可以确认的任务，并沿用同一组材料完成报告和汇报。</p>
 <p><img src="assets/diagrams/journey.svg" alt="研究流程"></p>
@@ -370,4 +370,4 @@ npm.cmd start
 </article><article id="p11"><h1>素材与授权记录</h1>
 <p>研序项目的代码、产品文档与演示由项目作者整理。第三方依赖沿用各自的许可条款，版本见<a href="frontend/package-lock.json">前端依赖锁定文件</a>和<a href="backend/requirements-industry.txt">后端依赖清单</a>。</p>
 <p>思源宋体随附 <a href="frontend/public/pixel/assets/fonts/SourceHanSerif-OFL.txt">SIL Open Font License</a>。示例报告所用行业资料的发布机构与原文链接列于报告末尾。素材目录收录工作台实机截图与本地演示录像。</p>
-</article><article id="p13"><h1>样例成果</h1><p><a href="examples/reports/green.html">阅读中国绿色环保行业研究 · 8 章</a>　 <a href="examples/presentations/nev.pptx">下载新能源汽车汇报 PPTX</a></p><img src="assets/screenshots/07-slides.png"><img src="assets/screenshots/08-pixel.png"></article><footer>研序　/　AI 行业研究工作台</footer></main><script>function show(){let id=location.hash.slice(1)||'p0';document.querySelectorAll('article,nav a').forEach(el=>el.classList.toggle('on',el.id===id||el.hash==='#'+id));scrollTo(0,0)}onhashchange=show;show()</script></html>
+</article><article id="p13"><h1>样例成果</h1><p><a href="examples/reports/green.html">阅读中国绿色环保行业研究 · 8 章</a></p><img src="assets/screenshots/07-slides.png"><img src="assets/screenshots/08-pixel.png"></article><footer>研序　/　AI 行业研究工作台</footer></main><script>function show(){let id=location.hash.slice(1)||'p0';document.querySelectorAll('article,nav a').forEach(el=>el.classList.toggle('on',el.id===id||el.hash==='#'+id));scrollTo(0,0)}onhashchange=show;show()</script></html>
